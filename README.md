@@ -9,6 +9,23 @@ This repository holds no code. It is a directory of small YAML items with perman
 UIDs, validated by `tl check`. Consumers import it under a namespace and reference
 its controls as `masvs:SR-0001`.
 
+## Before you rely on this
+
+**This source is deliberately not ratified.** It is a transcription of a published
+standard, not expert advice. Nobody here has judged whether a clause is right for your work.
+
+You can borrow it as it stands while you explore. Before you rely on it in production,
+make your own copy, have someone qualified check and ratify the items you use, and point
+your project at a tag of that copy. `tl check --deep-strict` (throughline 6.4.0 or later)
+names the items that still need ratifying.
+[Adopting a published source](https://github.com/rhodium-org/throughline/blob/main/ADOPTING_SOURCES.md)
+gives the steps.
+
+- **Checking a control:** find its identifier (`attrs.source_ref`, such as
+  `MASVS-STORAGE-1`) in [OWASP MASVS 2.1.0](https://github.com/OWASP/masvs).
+- **Sharing your copy:** the control text is under CC BY-SA 4.0. If you share a changed
+  version, it must be under the same licence. See [NOTICE](NOTICE).
+
 ## Status
 
 This is the **complete MASVS v2.1.0 edition** —
